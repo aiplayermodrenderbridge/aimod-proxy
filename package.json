@@ -1,0 +1,12 @@
+{
+  "name": "aimod-bedrock-proxy",
+  "version": "1.0.0",
+  "description": "Proxy server for AI Players Mod Bedrock Edition",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.0.0"
+  }
+}
